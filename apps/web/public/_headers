@@ -1,0 +1,69 @@
+# Cloudflare Pages: give the AR models their proper types. iPhones and iPads expect USDZ as model/vnd.usdz+zip.
+/models/lattice.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/bloch.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/lattice.glb
+  Content-Type: model/gltf-binary
+/models/bloch.glb
+  Content-Type: model/gltf-binary
+/models/threat_z10.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/threat_z10.glb
+  Content-Type: model/gltf-binary
+/models/threat_z20.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/threat_z20.glb
+  Content-Type: model/gltf-binary
+/models/shor_15.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/shor_15.glb
+  Content-Type: model/gltf-binary
+/models/shor_21.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/shor_21.glb
+  Content-Type: model/gltf-binary
+/models/shor_35.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/shor_35.glb
+  Content-Type: model/gltf-binary
+/models/grover_r0.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/grover_r0.glb
+  Content-Type: model/gltf-binary
+/models/grover_r1.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/grover_r1.glb
+  Content-Type: model/gltf-binary
+/models/grover_r2.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/grover_r2.glb
+  Content-Type: model/gltf-binary
+/models/grover_r3.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/grover_r3.glb
+  Content-Type: model/gltf-binary
+/models/grover_r4.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/grover_r4.glb
+  Content-Type: model/gltf-binary
+/models/lattice_long.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/lattice_long.glb
+  Content-Type: model/gltf-binary
+/models/lattice_short.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/lattice_short.glb
+  Content-Type: model/gltf-binary
+/models/attack_cliff.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/attack_cliff.glb
+  Content-Type: model/gltf-binary
+/models/kyber_module.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/kyber_module.glb
+  Content-Type: model/gltf-binary
+/models/proof_wall.usdz
+  Content-Type: model/vnd.usdz+zip
+/models/proof_wall.glb
+  Content-Type: model/gltf-binary
