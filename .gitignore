@@ -1,0 +1,32 @@
+# Installed packages and build output: pnpm install and vite build make these again.
+node_modules/
+dist/
+.vite/
+.turbo/
+.cache/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and local settings: never commit these.
+.env
+.env.*
+.dev.vars
+.wrangler/
+*.pem
+*.key
+credentials*.json
+.claude/
+
+# Editors and the OS
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
