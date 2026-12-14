@@ -5,6 +5,7 @@
 Q-Day Lab is an interactive website that shows, step by step and with every number computed live in your browser,
 why a large quantum computer would break today's public-key encryption, and how ML-KEM (FIPS 203), the
 post-quantum replacement browsers already use, keeps data safe.
+Link for the video demo: https://youtu.be/0vU4plHTkcs
 
 ## What's inside
 
