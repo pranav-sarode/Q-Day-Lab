@@ -1,0 +1,29 @@
+{
+  "generator": "quantum/shor15_circuit.py",
+  "qiskit": "2.6.3",
+  "N": 15,
+  "a": 7,
+  "qubits": 7,
+  "counting": 3,
+  "work": 4,
+  "gates": {
+    "cswap": 5,
+    "cx": 4,
+    "h": 3,
+    "measure": 3,
+    "x": 1,
+    "qft_dg": 1
+  },
+  "twoQubitGates": 43,
+  "depth": 138,
+  "ideal": [
+    0.25,
+    0.0,
+    0.25,
+    0.0,
+    0.25,
+    0.0,
+    0.25,
+    0.0
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "generator": "quantum/shor15_noise.py",
+  "qiskit": "2.6.3",
+  "aer": "0.18.4",
+  "runtime": "0.52.1",
+  "backend": {
+    "name": "fake_kingston",
+    "chip": "ibm_kingston",
+    "qubits": 156,
+    "calibrated": "2026-04-15"
+  },
+  "shots": 4096,
+  "seeds": {
+    "transpiler": 7,
+    "simulator": 2026
+  },
+  "peaks": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "circuits": [
+    {
+      "id": "shor",
+      "label": "Shor, N = 15, a = 7",
+      "qubits": 7,
+      "twoQubitGates": 80,
+      "depth": 228,
+      "noErrorChance": 0.8514,
+      "ideal": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "counts": [
+        1029,
+        10,
+        981,
+        15,
+        1036,
+        18,
+        995,
+        12
+      ],
+      "inPeaks": 0.9866
+    },
+    {
+      "id": "decoy",
+      "label": "Decoy: no multiplication",
+      "qubits": 7,
+      "twoQubitGates": 11,
+      "depth": 40,
+      "noErrorChance": 0.9607,
+      "ideal": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "counts": [
+        981,
+        16,
+        988,
+        12,
+        1039,
+        15,
+        1033,
+        12
+      ],
+      "inPeaks": 0.9866
+    }
+  ],
+  "textbook": [
+    {
+      "N": 15,
+      "a": 7,
+      "qubits": 12,
+      "twoQubitGates": 877,
+      "depth": 2770,
+      "noErrorChance": 0.187
+    },
+    {
+      "N": 21,
+      "a": 2,
+      "qubits": 15,
+      "twoQubitGates": 16068,
+      "depth": 58856,
+      "noErrorChance": 4.36e-12
+    }
+  ]
+}
