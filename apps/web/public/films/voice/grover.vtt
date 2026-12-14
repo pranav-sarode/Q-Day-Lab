@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.810
+The Grover interlude.
+
+2
+00:00:01.810 --> 00:00:05.020
+Why does AES survive a quantum computer?
+
+3
+00:00:05.620 --> 00:00:09.590
+Without a shortcut, finding a key means trying keys one by one.
+
+4
+00:00:09.590 --> 00:00:16.570
+AES-256 has 2^256 of them: far too many to search.
+
+5
+00:00:17.380 --> 00:00:19.920
+Grover's algorithm boosts the right answer.
+
+6
+00:00:19.920 --> 00:00:23.500
+Flip the key's sign, then reflect everything about the average.
+
+7
+00:00:23.500 --> 00:00:27.760
+After three rounds, the key comes up 96% of the time.
+
+8
+00:00:28.560 --> 00:00:31.160
+But Grover only gives a square-root speed-up.
+
+9
+00:00:31.160 --> 00:00:39.810
+AES-256 against a quantum computer is about as hard as AES-128 is today: still out of reach.
+
+10
+00:00:40.620 --> 00:00:43.240
+So NIST uses AES as the yardstick.
+
+11
+00:00:43.240 --> 00:00:51.680
+ML-KEM-768, the one in this lab and in Chrome, is rated against AES-192: category 3.
+
+12
+00:00:52.490 --> 00:00:57.800
+Now try it yourself: open the lab, change the numbers, and predict what happens.

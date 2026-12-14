@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.270
+Room 05: the Proof Room.
+
+2
+00:00:02.270 --> 00:00:04.850
+How do we know our ML-KEM is correct?
+
+3
+00:00:05.450 --> 00:00:11.020
+NIST publishes an answer key: 240 test cases, with exact outputs.
+
+4
+00:00:11.020 --> 00:00:13.560
+Our code passes all 240.
+
+5
+00:00:13.560 --> 00:00:17.910
+And changing one answer on purpose makes exactly that test fail.
+
+6
+00:00:18.710 --> 00:00:21.170
+How do we know the answer key is really NIST's?
+
+7
+00:00:21.170 --> 00:00:28.390
+Each file has a fingerprint, a SHA-256 hash, and the room checks it in your browser before using it.
+
+8
+00:00:29.190 --> 00:00:31.480
+Then independent witnesses join in.
+
+9
+00:00:31.480 --> 00:00:35.730
+The open-source noble library makes the same keys, byte for byte.
+
+10
+00:00:35.730 --> 00:00:43.590
+And your browser's own ML-KEM-768, if it has one, opens our ciphertexts to the same shared keys.
+
+11
+00:00:44.390 --> 00:00:47.550
+And the limits, honestly: this shows the maths is right.
+
+12
+00:00:47.550 --> 00:00:53.070
+Not that the code resists timing attacks, and not an official NIST validation.
+
+13
+00:00:53.870 --> 00:00:59.180
+Now try it yourself: open the lab, change the numbers, and predict what happens.

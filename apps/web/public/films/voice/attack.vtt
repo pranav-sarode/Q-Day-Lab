@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.320
+Room 03: the Attack Lab.
+
+2
+00:00:02.320 --> 00:00:06.000
+Can a lattice attack break a toy key? And where does it stop?
+
+3
+00:00:06.600 --> 00:00:09.810
+The attacker turns the noisy equations into a lattice.
+
+4
+00:00:09.810 --> 00:00:14.040
+Hidden inside is one very short vector, made of the noise itself.
+
+5
+00:00:14.040 --> 00:00:15.930
+The needle in the haystack.
+
+6
+00:00:16.730 --> 00:00:23.350
+LLL tidies the basis, swapping and subtracting neighbouring rows over 16,000 times.
+
+7
+00:00:23.350 --> 00:00:25.670
+Then the needle shows up as one deep dip.
+
+8
+00:00:25.670 --> 00:00:28.120
+From the needle, the secret follows.
+
+9
+00:00:28.920 --> 00:00:33.650
+On bigger toys, the attack wins every time up to 64 unknowns.
+
+10
+00:00:33.650 --> 00:00:35.180
+Then it falls off a cliff.
+
+11
+00:00:35.180 --> 00:00:40.090
+Real ML-KEM-768 has 768.
+
+12
+00:00:40.890 --> 00:00:44.580
+Stronger tools exist, but their cost grows exponentially.
+
+13
+00:00:44.580 --> 00:00:54.010
+For ML-KEM-768 the estimate is about 2^182 operations: far beyond any computer.
+
+14
+00:00:54.810 --> 00:01:00.120
+Now try it yourself: open the lab, change the numbers, and predict what happens.

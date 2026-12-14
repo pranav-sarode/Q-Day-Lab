@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.140
+Room 01: the Shor Lab.
+
+2
+00:00:02.140 --> 00:00:06.100
+How would a quantum computer break RSA and Diffie-Hellman?
+
+3
+00:00:06.710 --> 00:00:09.170
+Multiplying two big primes is instant.
+
+4
+00:00:09.170 --> 00:00:13.020
+Going backwards, from the product to the primes, is called factoring.
+
+5
+00:00:13.020 --> 00:00:20.220
+At RSA size, even 10^18 operations a second would need over 100 million years.
+
+6
+00:00:21.020 --> 00:00:25.230
+Here's the trick: keep multiplying by 7 on a 15-hour clock.
+
+7
+00:00:25.230 --> 00:00:27.470
+The values repeat every 4 steps.
+
+8
+00:00:27.470 --> 00:00:32.130
+That repeat length, the period, quickly gives the factors: 3 and 5.
+
+9
+00:00:33.820 --> 00:00:37.040
+Finding the period is the quantum computer's job.
+
+10
+00:00:37.040 --> 00:00:41.790
+Every possibility adds an arrow. For most readings, the arrows cancel out.
+
+11
+00:00:41.790 --> 00:00:46.250
+Only at multiples of 16/r do they line up into peaks.
+
+12
+00:00:48.620 --> 00:00:53.400
+One measurement gives 853, out of 1,024.
+
+13
+00:00:53.400 --> 00:00:57.750
+Continued fractions turn that into 5/6, so the period is 6.
+
+14
+00:00:57.750 --> 00:01:00.600
+And 21 splits into 3 × 7.
+
+15
+00:01:01.400 --> 00:01:03.400
+The same trick breaks Diffie-Hellman.
+
+16
+00:01:03.400 --> 00:01:09.510
+Its secret is a discrete logarithm, and the colours repeat with a step that is the secret itself.
+
+17
+00:01:09.510 --> 00:01:12.180
+Shor's algorithm finds that step too.
+
+18
+00:01:12.980 --> 00:01:14.510
+So how close is this?
+
+19
+00:01:14.510 --> 00:01:23.100
+The estimate for RSA-2048 fell from 20 million noisy qubits in 2019 to under a million in 2025.
+
+20
+00:01:23.100 --> 00:01:26.900
+No machine is close yet. But recorded data can wait.
+
+21
+00:01:27.700 --> 00:01:33.010
+Now try it yourself: open the lab, change the numbers, and predict what happens.

@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.028
+This is Q-Day Lab.
+
+2
+00:00:02.048 --> 00:00:07.796
+Seven rooms that show why a quantum computer would break today's encryption, and what replaces it.
+
+3
+00:00:08.000 --> 00:00:12.858
+Every room explains itself at your level: Simple, Standard or Expert.
+
+4
+00:00:13.633 --> 00:00:19.153
+Room 00 starts with the threat: what's recorded today can be decrypted on Q-Day.
+
+5
+00:00:22.200 --> 00:00:27.997
+In the Shor Lab, a simulated quantum computer factors 15, 21 and 35.
+
+6
+00:00:28.017 --> 00:00:31.555
+Predict the peaks, measure once, and watch the period appear.
+
+7
+00:00:33.700 --> 00:00:39.121
+Continued fractions turn one measurement into the period, and the period into the factors.
+
+8
+00:00:40.667 --> 00:00:46.432
+The Grover interlude shows why AES survives: the search only speeds up by a square root.
+
+9
+00:00:47.867 --> 00:00:53.315
+In the Lattice Lab, Gauss reduction shrinks a skewed basis down to the shortest vector.
+
+10
+00:00:55.067 --> 00:01:01.080
+The Attack Lab runs a real lattice attack on toy keys, and shows exactly where it stops working.
+
+11
+00:01:02.633 --> 00:01:10.028
+The Kyber Glass Box opens ML-KEM-768 step by step, with every number computed live.
+
+12
+00:01:11.367 --> 00:01:17.299
+And the Proof Room checks it against all 240 of NIST's test vectors, in your browser.
+
+13
+00:01:19.033 --> 00:01:24.330
+In the playground, you build circuits on up to four qubits, and the results match Qiskit.
+
+14
+00:01:25.767 --> 00:01:32.380
+The spatial lab puts the maths in 3D: rotate a lattice and watch LLL shorten its basis.
+
+15
+00:01:32.400 --> 00:01:38.179
+Turn a qubit on the Bloch sphere. On a phone it opens in AR; in a headset, in VR.
+
+16
+00:01:39.633 --> 00:01:43.075
+Every room has a short narrated film, with subtitles.
+
+17
+00:01:49.900 --> 00:01:56.446
+Meet Q, your guide. Q takes you anywhere, explains the step you're on, and answers questions about the lab.
+
+18
+00:02:02.500 --> 00:02:05.837
+Q-Day Lab: change the numbers, and see for yourself.

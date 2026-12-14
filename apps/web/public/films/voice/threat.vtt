@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.160
+Room 00: The Threat.
+
+2
+00:00:02.160 --> 00:00:06.460
+Can data sent today be read once a quantum computer exists?
+
+3
+00:00:07.060 --> 00:00:11.780
+Bob hands out an open padlock. Anyone can copy it, but it can only lock.
+
+4
+00:00:11.780 --> 00:00:16.450
+Alice locks a fresh key in a box with it, and only Bob can open the box.
+
+5
+00:00:16.450 --> 00:00:18.500
+ML-KEM works like this.
+
+6
+00:00:19.310 --> 00:00:21.520
+Diffie-Hellman works like mixing paint.
+
+7
+00:00:21.520 --> 00:00:25.570
+Each side mixes a secret colour into a public one, and they swap.
+
+8
+00:00:25.570 --> 00:00:29.990
+Both end up with the same colour, and an eavesdropper can't un-mix it.
+
+9
+00:00:30.800 --> 00:00:35.820
+Here's the catch: an attacker can record today's locked messages and simply wait.
+
+10
+00:00:35.820 --> 00:00:39.860
+On Q-Day, a quantum computer opens the old key exchanges.
+
+11
+00:00:39.860 --> 00:00:41.910
+But the hybrid ones stay shut.
+
+12
+00:00:42.700 --> 00:00:46.310
+Why is it hard today? Plant flags, then take giant steps.
+
+13
+00:00:46.310 --> 00:00:48.580
+That turns 36 tries into 10.
+
+14
+00:00:48.580 --> 00:00:55.160
+At real key sizes, the flag table alone would need 2^126 entries.
+
+15
+00:00:55.160 --> 00:00:57.680
+Far more than any computer can store.
+
+16
+00:00:58.470 --> 00:01:01.310
+That's why browsers now put two locks on one door.
+
+17
+00:01:01.310 --> 00:01:06.340
+A quantum computer can pick the Diffie-Hellman lock, but the ML-KEM lock holds.
+
+18
+00:01:06.340 --> 00:01:10.620
+And if young ML-KEM ever had a flaw, the old lock would still hold.
+
+19
+00:01:10.620 --> 00:01:12.930
+Chrome does exactly this today.
+
+20
+00:01:13.730 --> 00:01:19.040
+Now try it yourself: open the lab, change the numbers, and predict what happens.

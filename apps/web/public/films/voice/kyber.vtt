@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.740
+Room 04: the Kyber Glass Box.
+
+2
+00:00:02.740 --> 00:00:07.230
+What happens inside ML-KEM-768, step by step?
+
+3
+00:00:07.830 --> 00:00:13.630
+In ML-KEM, a number is really a polynomial with 256 coefficients.
+
+4
+00:00:13.630 --> 00:00:18.950
+Multiplying by x shifts them around a ring, flipping the sign of the one that wraps.
+
+5
+00:00:19.750 --> 00:00:25.160
+Bob makes his key by hiding a small secret under random-looking numbers and a little noise.
+
+6
+00:00:25.160 --> 00:00:28.220
+He publishes the result, and keeps the secret.
+
+7
+00:00:29.020 --> 00:00:34.790
+Alice turns each bit of her message into a hand on a clock: top for 0, bottom for 1.
+
+8
+00:00:34.790 --> 00:00:39.690
+The noise nudges the hands, but in this run never far enough to flip a bit.
+
+9
+00:00:40.490 --> 00:00:44.020
+If anyone tampers with the ciphertext, Bob's check fails.
+
+10
+00:00:44.020 --> 00:00:49.100
+He quietly returns a random-looking key instead, and the tamperer learns nothing.
+
+11
+00:00:49.900 --> 00:00:54.020
+ML-KEM keeps a message secret, but it doesn't prove who sent it.
+
+12
+00:00:54.020 --> 00:00:57.440
+For that, Alice also signs it with ML-DSA.
+
+13
+00:00:57.440 --> 00:01:00.900
+And Bob rejects anything that isn't really from her.
+
+14
+00:01:01.700 --> 00:01:07.010
+Now try it yourself: open the lab, change the numbers, and predict what happens.
